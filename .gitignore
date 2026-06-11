@@ -1,0 +1,15 @@
+# Claude Code
+.claude/settings.local.json
+.claude/cache/
+.claude/backups/
+.claude/plans/
+.claude/sessions/
+.claude/shell-snapshots/
+.claude/telemetry/
+.claude/file-history/
+.claude/.last-cleanup
+.claude/.last-update-result.json
+
+# OS
+Thumbs.db
+.DS_Store
